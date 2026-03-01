@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  practise:
+  - apiVersion: v2
+    appVersion: java-app
+    created: "2026-03-01T12:04:21.320165042Z"
+    description: A Helm chart for Kubernetes
+    digest: 5b5b91ead0c19b6c61a0f7bbae131f94cfa3d922eb99f12b8802b610b8e82cca
+    name: practise
+    type: application
+    urls:
+    - practise-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-01T12:04:21.319320742Z"
